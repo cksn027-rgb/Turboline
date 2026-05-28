@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Kurumsal Müşteri",
+    "rating": 5,
+    "comment": "Parça uyumluluğu ve teslimat süreci çok başarılıydı."
+  },
+  {
+    "name": "Servis İşletmesi",
+    "rating": 5,
+    "comment": "OEM kalite ürünleri piyasa altı fiyatla temin ettik."
+  },
+  {
+    "name": "Bireysel Müşteri",
+    "rating": 4,
+    "comment": "Sipariş sonrası bilgilendirme net ve profesyoneldi."
+  }
+]

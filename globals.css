@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { background: #07090d; color: #f5f7fb; }
+
+.input {
+  @apply w-full rounded-xl border border-turbo-line bg-turbo-black px-4 py-3 text-sm text-white outline-none focus:border-turbo-red;
+}
+.btn {
+  @apply rounded-xl bg-turbo-red px-5 py-3 text-sm font-bold text-white transition hover:opacity-90;
+}
+.card {
+  @apply rounded-2xl border border-turbo-line bg-turbo-panel shadow-xl shadow-black/20;
+}
